@@ -1,80 +1,48 @@
-# Project Title
+# Performance optimisation
+This package should be used by every ninja programmer interested by tunning or monitoring the performance of his applications.
 
-One Paragraph of project description goes here
+## Content
+This package contains the following tools
+*   tool_Freq: used to determine what are the different frequency used by your processor during different scenario (AVX1, AVX2, Turbo ON/OFF...)
 
-## Getting Started
+*   ...
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-### Prerequisites
-
-What things you need to install the software and how to install them
-
-```
-Give examples
-```
-
-### Installing
+## Installing
 
 A step by step series of examples that tell you have to get a development env running
 
-Say what the step will be
-
 ```
-Give the example
-```
-
-And repeat
-
-```
-until finished
+git clone git@github.com:PourroyJean/performance_modelisation.git performance_modelisation
+cd performance_modelisation
+mkdir build
+cd build
+cmake ..
 ```
 
-End with an example of getting some data out of the system or using it for a little demo
+# Example
+Here is an example explaining how to use `tool_freq`:
+```
+cd performance_modelisation/build/bin
+./tool_freq
+```
+
 
 ## Running the tests
 
 Explain how to run the automated tests for this system
 
-### Break down into end to end tests
 
-Explain what these tests test and why
+## Requirement
 
-```
-Give an example
-```
+* [CMAKE](https://cmake.org/) - An open-source, cross-platform family of tools designed to build, test and package software
 
-### And coding style tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-## Deployment
-
-Add additional notes about how to deploy this on a live system
-
-## Built With
-
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
-* [Maven](https://maven.apache.org/) - Dependency Management
-* [ROME](https://rometools.github.io/rome/) - Used to generate RSS Feeds
-
-## Contributing
-
-Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c63ec426) for details on our code of conduct, and the process for submitting pull requests to us.
-
-## Versioning
-
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags).
 
 ## Authors
 
-* **Billie Thompson** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
-
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+* **[Jean Pourroy](https://www.linkedin.com/in/pourroyjean/)** - PHD strudent at ENS Paris Saclay - HPE
+* **[Fred]()** - Ninja
+* **[Dml]()** - Ninja
 
 ## License
 
